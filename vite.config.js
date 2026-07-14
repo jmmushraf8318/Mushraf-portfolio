@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 
 export default defineConfig({
-  base: '/Mushraf-Portfolio.io/',
+  base: '/Mushraf-portfolio/',
   plugins: [react()],
   resolve: {
     alias: {

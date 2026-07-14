@@ -6,7 +6,7 @@ import WorkPage from "./pages/WorkPage"
 
 function AppContent() {
   return (
-    <Router basename="/Mushraf-Portfolio.io">
+    <Router basename="/Mushraf-portfolio">
       <div className="App">
         <Navbar />
         <Routes>
